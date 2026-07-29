@@ -2,6 +2,8 @@ import prettier from "eslint-config-prettier";
 import tseslint from "typescript-eslint";
 import unusedImports from "eslint-plugin-unused-imports";
 
+const require = createRequire(import.meta.url);
+
 const nodeGlobals = {
   Buffer: "readonly",
   NodeJS: "readonly",
